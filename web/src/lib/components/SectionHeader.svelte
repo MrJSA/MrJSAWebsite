@@ -34,4 +34,10 @@
 		flex-wrap: wrap;
 		margin-bottom: clamp(32px, 5vw, 56px);
 	}
+	.extra {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		flex-wrap: wrap;
+	}
 </style>
