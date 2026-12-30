@@ -151,6 +151,7 @@ h4 {
 	line-height: 1.1;
 	letter-spacing: -0.01em;
 	margin: 0;
+	overflow-wrap: break-word;
 	font-weight: 600;
 }
 
@@ -353,6 +354,7 @@ p {
 	color: var(--text-muted);
 	font-size: 1.05rem;
 	line-height: 1.75;
+	overflow-wrap: break-word;
 }
 
 .prose > * + * {
@@ -542,5 +544,19 @@ p {
 		opacity: 0;
 		transform: translateY(14px);
 		filter: blur(6px);
+	}
+}
+
+/* The heading anchors only appear on hover and hang into the left margin — on phones there is no margin and no hover. */
+@media (max-width: 640px), (hover: none) {
+	.prose .anchor {
+		display: none;
+	}
+}
+
+/* Long German compounds ("Datenschutzerklärung") do not fit a small phone in one line. */
+@media (max-width: 420px) {
+	:is(h1, h2, h3, h4) {
+		hyphens: auto;
 	}
 }

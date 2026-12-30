@@ -6,6 +6,7 @@ order: 1
 category: Software
 status: Live
 featured: true
+cover: /images/projects/rustcraft.webp
 tags: [Rust, Axum, SQLx, PostgreSQL, SvelteKit, Docker, Stripe, PayPal]
 links:
   - label: See it in action

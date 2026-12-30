@@ -105,6 +105,7 @@
 		color: var(--text-muted);
 		font-size: 0.93rem;
 		font-weight: 500;
+		white-space: nowrap;
 		transition:
 			color 0.2s,
 			background 0.2s;
@@ -153,7 +154,7 @@
 		cursor: pointer;
 	}
 
-	@media (max-width: 760px) {
+	@media (max-width: 920px) {
 		.menu {
 			display: grid;
 		}
@@ -187,6 +188,43 @@
 			padding: 14px 12px;
 			font-size: 1.05rem;
 			border-radius: var(--radius-sm);
+		}
+	}
+	.bar > :global(.logo) {
+		flex: none;
+	}
+	/* Small phones: logo and all four buttons have to share ~330 px — the shop shows as an icon only. */
+	@media (max-width: 420px) {
+		.bar {
+			gap: 12px;
+		}
+		.actions {
+			gap: 6px;
+		}
+		.shop {
+			width: 38px;
+			padding: 0;
+			justify-content: center;
+		}
+		.shop span {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			overflow: hidden;
+			clip-path: inset(50%);
+			white-space: nowrap;
+		}
+		.bar > :global(.logo) {
+			gap: 8px;
+		}
+		.bar > :global(.logo small) {
+			letter-spacing: 0.13em;
+		}
+	}
+	/* The smallest phones: the chip alone — it already says MrJSA. */
+	@media (max-width: 359px) {
+		.bar > :global(.logo .word) {
+			display: none;
 		}
 	}
 </style>
