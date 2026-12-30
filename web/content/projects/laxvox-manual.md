@@ -2,7 +2,7 @@
 title: Lax Vox Voice Guide
 summary: An evidence-based guide to the Lax Vox water-resistance tube technique — 16 chapters on how it works, setup, dosage and safety, with 22 progressive exercises and five ready-to-use routines, in English and German.
 date: 2026-12-15
-order: 4
+order: 5
 category: Audio
 status: Live
 featured: true

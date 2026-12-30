@@ -2,7 +2,7 @@
 title: X32 / M32 Field Guide
 summary: A complete technical manual and field guide for the Behringer X32 and Midas M32 digital mixing consoles — 19 chapters from gain staging and AES50 stageboxes to Waves SuperRack Performer, in English and German.
 date: 2026-11-08
-order: 3
+order: 4
 category: Audio
 status: Live
 cover: /images/projects/x32-manual.webp

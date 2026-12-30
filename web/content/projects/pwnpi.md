@@ -2,7 +2,7 @@
 title: PwnPi
 summary: USB and wireless pentest firmware for the Raspberry Pi Zero W and Zero 2 W, built from scratch in Rust, Svelte 5 and Buildroot — inspired by P4wnP1 A.L.O.A., with DuckyScript 3.0, a composite USB gadget and a web console.
 date: 2026-12-29
-order: 5
+order: 2
 category: Software
 status: v0.1.0
 featured: true
