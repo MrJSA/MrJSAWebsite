@@ -24,6 +24,10 @@ others bring theirs to life.
 - **[X32 / M32 Field Guide](https://github.com/MrJSA/X32-Manual)** · a free, in-depth manual for the Behringer X32 and
   Midas M32 consoles: 19 chapters from gain staging and AES50 stageboxes to Waves SuperRack Performer, in English and
   German, at [x32.mrjsa.com](https://x32.mrjsa.com)
+- **[PwnPi](https://github.com/MrJSA/PwnPi)** · USB and wireless pentest firmware for the Raspberry Pi Zero W and
+  Zero 2 W, inspired by P4wnP1 A.L.O.A. and rebuilt from scratch in Rust, Svelte 5 and Buildroot: composite USB
+  gadget, DuckyScript 3.0, triggers, Wi-Fi and Bluetooth, all from a web console. Images on the
+  [latest release](https://github.com/MrJSA/PwnPi/releases/latest)
 - **[mrjsa.com](https://github.com/MrJSA/MrJSAWebsite)** · my website, SvelteKit + a tiny Rust server
 - **[RustCraft](https://github.com/MrJSA/RustCraft)** · the shop behind [shop.mrjsa.com](https://shop.mrjsa.com)
 - Some mods for different consoles
