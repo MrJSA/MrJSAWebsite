@@ -21,13 +21,6 @@ others bring theirs to life.
   teams and bands: ChordPro songs, transposing with capo, chord numbers, metronome, ambient pad, tuner, music theory
   and setlists shared with the whole band. Kotlin app + a Rust sync server, now free on
   [Google Play](https://play.google.com/store/apps/details?id=com.harmonicflow.app)
-- **[X32 / M32 Field Guide](https://github.com/MrJSA/X32-Manual)** · a free, in-depth manual for the Behringer X32 and
-  Midas M32 consoles: 19 chapters from gain staging and AES50 stageboxes to Waves SuperRack Performer, in English and
-  German, at [x32.mrjsa.com](https://x32.mrjsa.com)
-- **[PwnPi](https://github.com/MrJSA/PwnPi)** · USB and wireless pentest firmware for the Raspberry Pi Zero W and
-  Zero 2 W, inspired by P4wnP1 A.L.O.A. and rebuilt from scratch in Rust, Svelte 5 and Buildroot: composite USB
-  gadget, DuckyScript 3.0, triggers, Wi-Fi and Bluetooth, all from a web console. Images on the
-  [latest release](https://github.com/MrJSA/PwnPi/releases/latest)
 - **[Retro Game Converter](https://github.com/MrJSA/Retro-Game-Converter)** · converts retro game disc images and ROMs
   for emulators and real consoles: CHD, CSO, ZSO, RVZ, WBFS, PBP, VCD and M3U, with no external tools. Rust + Slint
   for Windows, macOS and Linux, downloads on the
@@ -35,6 +28,13 @@ others bring theirs to life.
 - **[YouTube Transcript Extractor](https://github.com/MrJSA/YouTubeTranscribeExtractor)** · fetches YouTube
   transcripts, cleans them into readable paragraphs and exports them as TXT or PDF. Rust + Slint for Windows, macOS
   and Linux, downloads on the [latest release](https://github.com/MrJSA/YouTubeTranscribeExtractor/releases/latest)
+- **[PwnPi](https://github.com/MrJSA/PwnPi)** · USB and wireless pentest firmware for the Raspberry Pi Zero W and
+  Zero 2 W, inspired by P4wnP1 A.L.O.A. and rebuilt from scratch in Rust, Svelte 5 and Buildroot: composite USB
+  gadget, DuckyScript 3.0, triggers, Wi-Fi and Bluetooth, all from a web console. Images on the
+  [latest release](https://github.com/MrJSA/PwnPi/releases/latest)
+- **[X32 / M32 Field Guide](https://github.com/MrJSA/X32-Manual)** · a free, in-depth manual for the Behringer X32 and
+  Midas M32 consoles: 19 chapters from gain staging and AES50 stageboxes to Waves SuperRack Performer, in English and
+  German, at [x32.mrjsa.com](https://x32.mrjsa.com)
 - **[mrjsa.com](https://github.com/MrJSA/MrJSAWebsite)** · my website, SvelteKit + a tiny Rust server
 - **[RustCraft](https://github.com/MrJSA/RustCraft)** · the shop behind [shop.mrjsa.com](https://shop.mrjsa.com)
 - Some mods for different consoles
