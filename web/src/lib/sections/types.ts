@@ -59,6 +59,11 @@ export interface AppsSection extends SectionBase {
 	limit?: number;
 }
 
+export interface ProgramsSection extends SectionBase {
+	type: 'programs';
+	limit?: number;
+}
+
 export interface SkillsSection extends SectionBase {
 	type: 'skills';
 	groups: { label: string; items: string[] }[];
@@ -90,6 +95,7 @@ export type HomeSection =
 	| ServicesSection
 	| ProjectsSection
 	| AppsSection
+	| ProgramsSection
 	| SkillsSection
 	| AboutSection
 	| ContactSection

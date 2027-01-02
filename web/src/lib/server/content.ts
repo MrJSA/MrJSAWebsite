@@ -120,6 +120,7 @@ export function getCollections(lang: Lang = defaultLang): Collections {
 		apps: sortEntries(
 			get('apps').map((r) => ({ ...toEntry<App>(r), privacyHtml: r.extras['privacy'] }))
 		),
+		programs: sortEntries(get('programs').map((r) => toEntry<App>(r))),
 		services: sortEntries(get('services').map((r) => toEntry<Service>(r))),
 		pages: sortEntries(get('pages').map((r) => toEntry<Page>(r)))
 	};

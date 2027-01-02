@@ -59,6 +59,7 @@ export const site = {
 				{ label: 'Services', href: '/#services' },
 				{ label: 'Projects', href: '/projects/' },
 				{ label: 'Apps', href: '/apps/' },
+				{ label: 'Programs', href: '/programs/' },
 				{ label: 'About', href: '/#about' },
 				{ label: 'Contact', href: '/#contact' }
 			]
@@ -72,6 +73,7 @@ export const site = {
 				{ label: 'Leistungen', href: '/#services' },
 				{ label: 'Projekte', href: '/projects/' },
 				{ label: 'Apps', href: '/apps/' },
+				{ label: 'Programme', href: '/programs/' },
 				{ label: 'Über mich', href: '/#about' },
 				{ label: 'Kontakt', href: '/#contact' }
 			]
@@ -144,6 +146,7 @@ const homeEn: HomeSection[] = [
 		onlyFeatured: false
 	},
 	{ type: 'apps', id: 'apps', eyebrow: 'Available now', title: 'Apps' },
+	{ type: 'programs', id: 'programs', eyebrow: 'For your desktop', title: 'Programs' },
 	{
 		type: 'skills',
 		id: 'stack',
@@ -232,6 +235,7 @@ const homeDe: HomeSection[] = [
 		onlyFeatured: false
 	},
 	{ type: 'apps', id: 'apps', eyebrow: 'Jetzt verfügbar', title: 'Apps' },
+	{ type: 'programs', id: 'programs', eyebrow: 'Für den Desktop', title: 'Programme' },
 	{
 		type: 'skills',
 		id: 'stack',

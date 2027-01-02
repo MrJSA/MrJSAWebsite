@@ -59,6 +59,7 @@ const en = {
 	readMore: 'Read more',
 	allProjects: 'All projects',
 	allApps: 'All apps',
+	allPrograms: 'All programs',
 	scrollLeft: 'Show previous',
 	scrollRight: 'Show more',
 	previous: 'Previous',
@@ -68,6 +69,7 @@ const en = {
 	platforms: 'Platforms',
 	projects: 'Projects',
 	apps: 'Apps',
+	programs: 'Programs',
 	portfolio: 'Portfolio',
 	projectsDescription:
 		'PCB designs, embedded firmware, apps and web services by MrJSA Technologies — hardware and software projects engineered end to end.',
@@ -78,6 +80,9 @@ const en = {
 	appsDescription:
 		'Apps for Android, iOS and the web by MrJSA Technologies — designed, built and published in-house, from first idea to store release.',
 	noApps: 'The first apps are on their way — check back soon.',
+	programsDescription:
+		'Desktop programs for Windows, macOS and Linux by MrJSA Technologies — designed, built and published in-house, ready to download.',
+	noPrograms: 'The first programs are on their way — check back soon.',
 	screenshots: 'Screenshots',
 	screenshot: 'screenshot',
 	enlargeImage: 'Enlarge image',
@@ -89,6 +94,7 @@ const en = {
 	privacyDescription: (app: string) => `Privacy policy for the ${app} app.`,
 	privacyQuestions: 'Questions about this policy? Contact',
 	stores: {
+		download: 'Download latest version',
 		googlePlay: 'Get it on',
 		appStore: 'Download on the',
 		website: 'Visit the',
@@ -96,7 +102,8 @@ const en = {
 		web: 'Open the',
 		webLabel: 'Web app',
 		source: 'View the',
-		sourceLabel: 'Source code'
+		sourceLabel: 'Source code',
+		wiki: 'Read the Wiki'
 	},
 	glitchHint: (touch: boolean) => `${touch ? 'tap' : 'hover'} to glitch`,
 	chipLabel: 'MrJSA Technologies logo: a microchip on a circuit board',
@@ -126,6 +133,7 @@ const de: UiText = {
 	readMore: 'Mehr erfahren',
 	allProjects: 'Alle Projekte',
 	allApps: 'Alle Apps',
+	allPrograms: 'Alle Programme',
 	scrollLeft: 'Vorherige anzeigen',
 	scrollRight: 'Weitere anzeigen',
 	previous: 'Zurück',
@@ -135,6 +143,7 @@ const de: UiText = {
 	platforms: 'Plattformen',
 	projects: 'Projekte',
 	apps: 'Apps',
+	programs: 'Programme',
 	portfolio: 'Portfolio',
 	projectsDescription:
 		'Platinendesign, Embedded-Firmware, Apps und Webdienste von MrJSA Technologies — Hardware- und Softwareprojekte von Anfang bis Ende entwickelt.',
@@ -145,6 +154,9 @@ const de: UiText = {
 	appsDescription:
 		'Apps für Android, iOS und das Web von MrJSA Technologies — selbst entworfen, entwickelt und veröffentlicht, von der ersten Idee bis zum Store-Release.',
 	noApps: 'Die ersten Apps sind unterwegs — schau bald wieder vorbei.',
+	programsDescription:
+		'Desktop-Programme für Windows, macOS und Linux von MrJSA Technologies — selbst entworfen, entwickelt und veröffentlicht, bereit zum Download.',
+	noPrograms: 'Die ersten Programme sind unterwegs — schau bald wieder vorbei.',
 	screenshots: 'Screenshots',
 	screenshot: 'Screenshot',
 	enlargeImage: 'Bild vergrößern',
@@ -156,6 +168,7 @@ const de: UiText = {
 	privacyDescription: (app: string) => `Datenschutzerklärung für die App ${app}.`,
 	privacyQuestions: 'Fragen zu dieser Datenschutzerklärung? Schreib an',
 	stores: {
+		download: 'Neueste Version herunterladen',
 		googlePlay: 'Jetzt bei',
 		appStore: 'Laden im',
 		website: 'Zur',
@@ -163,7 +176,8 @@ const de: UiText = {
 		web: 'Öffne die',
 		webLabel: 'Web-App',
 		source: 'Zum',
-		sourceLabel: 'Quellcode'
+		sourceLabel: 'Quellcode',
+		wiki: 'Zum Wiki'
 	},
 	glitchHint: (touch: boolean) => `${touch ? 'Tippen' : 'Hovern'} zum Glitchen`,
 	chipLabel: 'Logo von MrJSA Technologies: ein Mikrochip auf einer Platine',

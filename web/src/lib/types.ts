@@ -35,6 +35,8 @@ export interface Project extends EntryBase {
 }
 
 export interface StoreLinks {
+	/** Direct download, e.g. the latest GitHub release. Shown first. */
+	download?: string;
 	googlePlay?: string;
 	appStore?: string;
 	/** The app's own website. */
@@ -42,6 +44,8 @@ export interface StoreLinks {
 	/** A web version of the app. */
 	web?: string;
 	source?: string;
+	/** Documentation, e.g. the GitHub wiki. */
+	wiki?: string;
 }
 
 export interface App extends EntryBase {
@@ -69,6 +73,8 @@ export interface Page extends EntryBase {
 export interface Collections {
 	projects: Project[];
 	apps: App[];
+	/** Desktop programs; same shape as apps. */
+	programs: App[];
 	services: Service[];
 	pages: Page[];
 }

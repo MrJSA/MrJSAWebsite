@@ -9,7 +9,7 @@ export function GET() {
 	if (site.url.includes('example.com') || site.email.includes('example.com')) {
 		console.warn('\n⚠  site.url / site.email in src/lib/config/site.ts are still placeholders.\n');
 	}
-	const { projects, apps, pages } = getCollections(defaultLang);
+	const { projects, apps, programs, pages } = getCollections(defaultLang);
 	// `lastmod` only where the content has a date — search engines ignore it once it proves unreliable.
 	const entries: { path: string; date?: string }[] = [
 		{ path: '/' },
@@ -20,6 +20,8 @@ export function GET() {
 			{ path: `/apps/${a.slug}/`, date: a.date },
 			...(a.privacyHtml ? [{ path: `/apps/${a.slug}/privacy/` }] : [])
 		]),
+		{ path: '/programs/' },
+		...programs.map((p) => ({ path: `/programs/${p.slug}/`, date: p.date })),
 		...pages.map((p) => ({ path: `/${p.slug}/` }))
 	];
 	// Every page exists in every language; each URL lists all its language versions.

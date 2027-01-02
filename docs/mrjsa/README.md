@@ -28,6 +28,13 @@ others bring theirs to life.
   Zero 2 W, inspired by P4wnP1 A.L.O.A. and rebuilt from scratch in Rust, Svelte 5 and Buildroot: composite USB
   gadget, DuckyScript 3.0, triggers, Wi-Fi and Bluetooth, all from a web console. Images on the
   [latest release](https://github.com/MrJSA/PwnPi/releases/latest)
+- **[Retro Game Converter](https://github.com/MrJSA/Retro-Game-Converter)** · converts retro game disc images and ROMs
+  for emulators and real consoles: CHD, CSO, ZSO, RVZ, WBFS, PBP, VCD and M3U, with no external tools. Rust + Slint
+  for Windows, macOS and Linux, downloads on the
+  [latest release](https://github.com/MrJSA/Retro-Game-Converter/releases/latest)
+- **[YouTube Transcript Extractor](https://github.com/MrJSA/YouTubeTranscribeExtractor)** · fetches YouTube
+  transcripts, cleans them into readable paragraphs and exports them as TXT or PDF. Rust + Slint for Windows, macOS
+  and Linux, downloads on the [latest release](https://github.com/MrJSA/YouTubeTranscribeExtractor/releases/latest)
 - **[mrjsa.com](https://github.com/MrJSA/MrJSAWebsite)** · my website, SvelteKit + a tiny Rust server
 - **[RustCraft](https://github.com/MrJSA/RustCraft)** · the shop behind [shop.mrjsa.com](https://shop.mrjsa.com)
 - Some mods for different consoles

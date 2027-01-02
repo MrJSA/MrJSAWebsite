@@ -4,7 +4,7 @@ How the repository is organised, how to run it locally, how to change content an
 
 ```
 web/                 SvelteKit frontend
-  content/           ← all content as Markdown (projects, apps, services, legal pages)
+  content/           ← all content as Markdown (projects, apps, programs, services, legal pages)
   src/lib/config/site.ts   ← name, links, nav and the homepage section list
   static/            images, logo/favicons (generated from .private/Logo.png), og.png
 src/                 Rust static file server
@@ -43,6 +43,7 @@ The "Shop" links point to `https://shop.mrjsa.com` unless `SHOP_URL` (Docker) / 
 | --- | --- |
 | New project | Add `web/content/projects/<slug>.md` (copy `example-pcb.md`) |
 | New app | Add `web/content/apps/<slug>/index.md` (+ optional `privacy.md`) |
+| New desktop program | Add `web/content/programs/<slug>/index.md` — same fields as an app, plus `stores.download` for a download button (e.g. the latest GitHub release) |
 | App privacy policy for Google Play | `privacy.md` next to the app → `https://<domain>/apps/<slug>/privacy/` |
 | New service | Add `web/content/services/<name>.md` |
 | New plain page (e.g. `/about`) | Add `web/content/pages/<slug>.md` (`footer: true` links it in the footer) |

@@ -14,11 +14,13 @@
 	const { t } = $derived(locale());
 	const buttons = $derived(
 		[
+			stores?.download && { href: stores.download, icon: 'download', label: t.stores.download },
 			stores?.googlePlay && { href: stores.googlePlay, icon: 'play', label: `${t.stores.googlePlay} Google Play` },
 			stores?.appStore && { href: stores.appStore, icon: 'phone', label: `${t.stores.appStore} App Store` },
 			stores?.website && { href: stores.website, icon: 'globe', label: `${t.stores.website} ${t.stores.websiteLabel}` },
 			stores?.web && { href: stores.web, icon: 'globe', label: `${t.stores.web} ${t.stores.webLabel}` },
-			stores?.source && { href: stores.source, icon: 'github', label: `${t.stores.source} ${t.stores.sourceLabel}` }
+			stores?.source && { href: stores.source, icon: 'github', label: `${t.stores.source} ${t.stores.sourceLabel}` },
+			stores?.wiki && { href: stores.wiki, icon: 'file', label: t.stores.wiki }
 		].filter((b): b is Button => !!b)
 	);
 </script>

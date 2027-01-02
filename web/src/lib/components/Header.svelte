@@ -154,7 +154,8 @@
 		cursor: pointer;
 	}
 
-	@media (max-width: 920px) {
+	/* The German menu needs about 971px since Programs was added. */
+	@media (max-width: 1000px) {
 		.menu {
 			display: grid;
 		}

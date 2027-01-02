@@ -25,6 +25,7 @@ export const sections: Record<HomeSection['type'], Component<SectionProps<any>>>
 	services: Services,
 	projects: Projects,
 	apps: Apps,
+	programs: Apps,
 	skills: Skills,
 	about: About,
 	contact: Contact,

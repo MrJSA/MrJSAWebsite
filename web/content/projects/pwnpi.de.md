@@ -10,8 +10,8 @@ links:
   - label: Quellcode auf GitHub
     href: https://github.com/MrJSA/PwnPi
     icon: github
-  - label: Schnellstart
-    href: https://github.com/MrJSA/PwnPi/blob/main/docs/QUICKSTART.md
+  - label: Zum Wiki
+    href: https://github.com/MrJSA/PwnPi/wiki
     icon: file
 ---
 

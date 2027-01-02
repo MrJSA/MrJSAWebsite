@@ -6,11 +6,15 @@
 	import SectionHeader from '#lib/components/SectionHeader.svelte';
 	import { locale } from '#lib/locale.svelte.js';
 	import type { SectionProps } from './registry';
-	import type { AppsSection } from './types';
+	import type { AppsSection, ProgramsSection } from './types';
 
-	let { section, data }: SectionProps<AppsSection> = $props();
+	// Shows either collection: apps or desktop programs (same card, different path).
+	let { section, data }: SectionProps<AppsSection | ProgramsSection> = $props();
 	const { t, href } = $derived(locale());
-	const shown = $derived(data.apps.slice(0, section.limit ?? 6));
+	const kind = $derived(section.type);
+	const base = $derived(`/${kind}/`);
+	const allLabel = $derived(kind === 'programs' ? t.allPrograms : t.allApps);
+	const shown = $derived(data[kind].slice(0, section.limit ?? 6));
 
 	let carousel = $state<Carousel>();
 	let canPrev = $state(false);
@@ -22,11 +26,11 @@
 		<div class="container">
 			<SectionHeader eyebrow={section.eyebrow} title={section.title}>
 				<CarouselNav {canPrev} {canNext} onprev={() => carousel?.prev()} onnext={() => carousel?.next()} />
-				<a class="btn" href={href('/apps/')}>{t.allApps} <Icon name="arrow" size={16} /></a>
+				<a class="btn" href={href(base)}>{allLabel} <Icon name="arrow" size={16} /></a>
 			</SectionHeader>
-			<Carousel bind:this={carousel} bind:canPrev bind:canNext label={section.title ?? t.allApps}>
+			<Carousel bind:this={carousel} bind:canPrev bind:canNext label={section.title ?? allLabel}>
 				{#each shown as app, i (app.slug)}
-					<AppCard {app} delay={(i % 3) * 80} />
+					<AppCard {app} {base} delay={(i % 3) * 80} />
 				{/each}
 			</Carousel>
 		</div>

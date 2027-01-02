@@ -4,17 +4,18 @@
 	import { locale } from '#lib/locale.svelte.js';
 	import Icon from './Icon.svelte';
 
-	let { app, delay = 0 }: { app: App; delay?: number } = $props();
+	/** `base` is the collection path: `/apps/` or `/programs/`. */
+	let { app, delay = 0, base = "/apps/" }: { app: App; delay?: number; base?: string } = $props();
 	const { t, href } = $derived(locale());
 </script>
 
-<a class="card app spotlight" href={href(`/apps/${app.slug}/`)} use:reveal={delay}>
+<a class="card app spotlight" href={href(`${base}${app.slug}/`)} use:reveal={delay}>
 	<div class="cover">
 		<div class="icon">
 			{#if app.icon}
 				<img src={app.icon} alt="" width="96" height="96" loading="lazy" />
 			{:else}
-				<Icon name="phone" size={40} />
+				<Icon name={base === "/programs/" ? "window" : "phone"} size={40} />
 			{/if}
 		</div>
 	</div>
